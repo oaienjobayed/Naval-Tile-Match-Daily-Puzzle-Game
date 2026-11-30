@@ -1,0 +1,28 @@
+/* Shob flat rong, kono gradient nai */
+:root{--bg:#0e2a47;--ink:#f4f1e8;--mute:#9db7d1;--panel:#17406a;--deep:#0a2038;--tile:#fdf6e3;--edge:#cdb98a;--accent:#e8503c}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 "Trebuchet MS","Segoe UI",sans-serif}
+.nt{max-width:420px;margin:0 auto;padding:14px}
+.nt h1{margin:0;font-size:1.4rem}
+.nt .top{display:flex;justify-content:space-between;align-items:baseline;color:var(--mute);font-size:.9rem}
+.nt .banner{border-radius:12px;padding:10px 14px;margin:10px 0;color:#fff}
+.nt .banner b{font-size:1.15rem}.nt .banner small{display:block;opacity:.95}
+.nt .board{position:relative;margin:14px auto;width:274px;height:228px}
+.nt .tile{position:absolute;width:44px;height:44px;font-size:26px;line-height:1;border-radius:9px;border:0;border-bottom:5px solid var(--edge);background:var(--tile);cursor:pointer;padding:0}
+.nt .tile.cov{filter:brightness(.5);cursor:default}
+.nt .tile.wet{background:#8cc7e8;border-bottom-color:#4f93b8;cursor:not-allowed}
+.nt .tile.wet::after{content:"💧";position:absolute;right:-2px;top:-4px;font-size:14px}
+.nt .tray{display:flex;gap:4px;padding:8px;border-radius:12px;background:var(--panel)}
+.nt .slot{flex:1;aspect-ratio:1;border-radius:8px;background:var(--deep);display:flex;align-items:center;justify-content:center;font-size:24px}
+.nt .slot.off{opacity:.25}
+.nt .msg{text-align:center;color:var(--mute);font-size:.9rem;margin:8px 0}
+.nt .card{background:var(--panel);border-radius:14px;padding:14px;margin-top:12px;text-align:center}
+.nt pre{white-space:pre-wrap;background:var(--deep);padding:10px;border-radius:10px;text-align:left}
+.nt .lb{text-align:left;margin-top:8px}
+.nt .lb div{display:flex;justify-content:space-between;background:var(--deep);border-radius:8px;padding:6px 10px;margin-top:4px}
+.nt .lb .me{border:2px solid var(--accent)}
+.nt button.main{font:inherit;color:#fff;background:var(--accent);border:0;border-radius:12px;padding:12px;width:100%;cursor:pointer;margin-top:8px}
+.splash{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:20px;text-align:center}
+.splash h1{margin:0;font-size:1.8rem}
+.splash p{margin:0;color:var(--mute)}
+.splash .emoji{font-size:2.2rem;letter-spacing:.3rem}
+.splash button{font:inherit;font-weight:700;color:#fff;background:var(--accent);border:0;border-radius:12px;padding:12px 24px;cursor:pointer;margin-top:8px}
